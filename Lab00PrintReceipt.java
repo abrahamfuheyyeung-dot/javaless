@@ -1,3 +1,5 @@
+package lab000;
+
 
 
 
@@ -87,11 +89,11 @@ public class Lab00PrintReceipt {
 		// Print the quantity, description, unit price, and total price for each type of item purchased
 		// Add the correct arguments to each printf statement to complete this section.
 		
-		System.out.printf("  %3d   %-20s                   %10.2f         %10.2f%n", qtyTV, TV, UP_TV, tpTV); // TVs
-		System.out.printf("  %3d   %-20s                   %10.2f         %10.2f%n", qtyVCR, VCR, UP_VCR, tpVCR); // VCRs
-		System.out.printf("  %3d   %-20s                   %10.2f         %10.2f%n", qtyRC, RC, UP_RC, tpRC); // Remote Controllers
-		System.out.printf("  %3d   %-20s                   %10.2f         %10.2f%n", qtyCDP, CDP, UP_CDP, tpCDP); // CD Players
-		System.out.printf("  %3d   %-20s                   %10.2f         %10.2f%n", qtyTR, TR, UP_TR, tpTR); // Tape Recorders
+		System.out.printf("  %3d   %-20s                   %,10.2f         %,10.2f%n", qtyTV, TV, UP_TV, tpTV); // TVs
+		System.out.printf("  %3d   %-20s                   %,10.2f         %,10.2f%n", qtyVCR, VCR, UP_VCR, tpVCR); // VCRs
+		System.out.printf("  %3d   %-20s                   %,10.2f         %,10.2f%n", qtyRC, RC, UP_RC, tpRC); // Remote Controllers
+		System.out.printf("  %3d   %-20s                   %,10.2f         %,10.2f%n", qtyCDP, CDP, UP_CDP, tpCDP); // CD Players
+		System.out.printf("  %3d   %-20s                   %,10.2f         %,10.2f%n", qtyTR, TR, UP_TR, tpTR); // Tape Recorders
 
 		// Add the correct argument to this printf statement to create a new line.
 		System.out.println(); // Create some white space between the list of items and the totals.
@@ -105,7 +107,7 @@ public class Lab00PrintReceipt {
 		// Print the sub total.
 		// Add the correct arguments to this printf statement to complete this section.
 		
-		System.out.printf("                    %37s         %10.2f%n", "Subtotal:", subTotal);
+		System.out.printf("                    %37s         %,10.2f%n", "Subtotal:", subTotal);
 	
 		
 		// Declare a variable to hold the tax incurred, and set its value to be
@@ -118,7 +120,7 @@ public class Lab00PrintReceipt {
 
 		// Print the tax on the sub total (also inform the customer about the tax rate percent).
 		// Add the correct arguments to this printf statement to complete this section.
-		System.out.printf("                                     %15s%.2f%s        %11.2f%n", "TAX @ ",TAX_RATE_PERCENT, "%", tax);
+		System.out.printf("                                     %15s%.2f%s        %,11.2f%n", "TAX @ ",TAX_RATE_PERCENT, "%", tax);
 		
 		
 
@@ -129,7 +131,7 @@ public class Lab00PrintReceipt {
 		
 		// Print the total amount
 		// Fill in the blank to complete this section.
-		System.out.printf("                                            %13s         %10.2f%n", "Total:", total);
+		System.out.printf("                                            %13s         %,10.2f%n", "Total:", total);
 	}
 	
 }
@@ -177,3 +179,4 @@ Enter # of Tape Recorders bought: 55
                                            TOTAL           34,479.36
 
 */
+
