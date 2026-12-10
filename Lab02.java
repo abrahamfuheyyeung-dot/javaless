@@ -263,7 +263,7 @@ public class Lab02LoopsAndNumbers {
 		for (int j = 2; j<=num; j++) {
 			
 			boolean prime = true;
-			for (int i = 1; i<j; i++) {
+			for (int i = 2; i<j; i++) {
 				if (j%i == 0) prime = false;
 			
 			}
