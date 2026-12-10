@@ -258,8 +258,24 @@ public class Lab02LoopsAndNumbers {
 	static String listPrimes(int capForPrimes) {
 		String res = "";
 
-		/* Write your code here */
-
+		int num = capForPrimes;
+		int sq = 1;
+		for (int j = 2; j<=num; j++) {
+			
+			boolean prime = true;
+			for (int i = 1; i<j; i++) {
+				if (j%i == 0) prime = false;
+			
+			}
+			if (prime) {
+				
+			
+			sq++;
+			res = res+ String.format("%6d", j);
+			if (sq%10 == 0 && j!= num) res = res + "\n";
+				
+			}
+		}
 		
 		return res;
 	}
